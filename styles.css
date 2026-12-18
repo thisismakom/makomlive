@@ -2632,18 +2632,21 @@ header.nav {
   border-bottom: 1px solid var(--red);
 }
 
-
 .live-logo {
-  display: block;
-  width: 145px;
-  height: auto;
-  margin: 0 auto 32px;
-  object-fit: contain;
+  display: block !important;
+  width: 140px !important;
+  max-width: 140px !important;
+  height: auto !important;
+  max-height: 120px !important;
+  object-fit: contain !important;
+  margin: 0 auto 32px !important;
 }
 
 @media (max-width: 600px) {
   .live-logo {
-    width: 110px;
-    margin-bottom: 26px;
+    width: 105px !important;
+    max-width: 105px !important;
+    max-height: 95px !important;
+    margin: 0 auto 24px !important;
   }
 }
