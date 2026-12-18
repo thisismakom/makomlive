@@ -2638,7 +2638,7 @@ header.nav {
   max-width: 140px;
   height: auto;
   object-fit: contain;
-  margin: 0 auto 32px;
+  margin: 0 auto 26px;
 }
 
 @media (max-width: 600px) {
