@@ -2631,3 +2631,10 @@ header.nav {
 
   border-bottom: 1px solid var(--red);
 }
+
+
+.live-logo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 34px;
+}
