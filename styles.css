@@ -2634,7 +2634,16 @@ header.nav {
 
 
 .live-logo {
-  width: 120px;
+  display: block;
+  width: 145px;
   height: auto;
-  margin-bottom: 34px;
+  margin: 0 auto 32px;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .live-logo {
+    width: 110px;
+    margin-bottom: 26px;
+  }
 }
