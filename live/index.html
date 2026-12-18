@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Watch Live | MAKOM</title>
+  <title>MAKOM Live | Worship • Prayer • Stillness</title>
 
   <link rel="icon" type="image/png" href="../Favicon.png">
 
@@ -17,9 +17,11 @@
     body {
       margin: 0;
       min-height: 100vh;
+
       display: flex;
       align-items: center;
       justify-content: center;
+
       padding: 40px 24px;
 
       background: #050505;
@@ -30,49 +32,85 @@
     }
 
     .live-inner {
-      width: min(650px, 100%);
+      width: min(700px, 100%);
     }
 
     .eyebrow {
-      margin-bottom: 28px;
+      margin-bottom: 30px;
+
+      color: #ed001b;
 
       font-size: 11px;
       font-weight: 700;
-      letter-spacing: .3em;
+      letter-spacing: .32em;
 
-      color: #ed001b;
+      text-transform: uppercase;
     }
 
     h1 {
-      margin: 0 0 24px;
+      margin: 0 0 28px;
 
-      font-size: clamp(46px, 8vw, 90px);
+      font-size: clamp(48px, 8vw, 92px);
       line-height: .95;
-      letter-spacing: -.04em;
+      letter-spacing: -.045em;
+
+      text-transform: uppercase;
     }
 
-    p {
-      margin: 0 auto 40px;
+    .description {
+      max-width: 580px;
+      margin: 0 auto 38px;
 
-      max-width: 500px;
       color: #aaa;
 
       font-size: 17px;
-      line-height: 1.7;
+      line-height: 1.8;
+    }
+
+    .next-label {
+      margin-bottom: 10px;
+
+      color: #777;
+
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .28em;
+
+      text-transform: uppercase;
+    }
+
+    .next-date {
+      margin-bottom: 42px;
+
+      color: #fff;
+
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: .05em;
     }
 
     .url {
+      color: #fff;
+
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: .15em;
+      letter-spacing: .16em;
+
       text-transform: uppercase;
     }
+
   </style>
 </head>
 
 <body>
 
   <main class="live-inner">
+
+    <img
+  src="../assets/makom-logo-header.png.png"
+  alt="MAKOM"
+  class="live-logo"
+>
 
     <div class="eyebrow">
       WORSHIP • PRAYER • STILLNESS
@@ -82,17 +120,25 @@
       MAKOM LIVE
     </h1>
 
-    <p>
-      Our next gathering will be available to watch online.
-      YouTube and Facebook streaming links will appear here
-      when the broadcast is ready.
+    <p class="description">
+      Join us online for unhurried worship, prayer, and stillness.
+      The livestream will be available here when the gathering begins.
     </p>
 
+    <div class="next-label">
+      NEXT GATHERING
+    </div>
+
+    <div class="next-date">
+      SATURDAY, JANUARY 23, 2027 · 6:00 PM AST
+    </div>
+
     <div class="url">
-      makomlive.com/live
+      MAKOMLIVE.COM/LIVE
     </div>
 
   </main>
 
 </body>
+
 </html>
